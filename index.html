@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern OCR Text Extractor</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer="true"></script>
+    <script src="https://unpkg.com/tesseract.js@4/dist/tesseract.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Modern OCR Text Extractor</h1>
+        <div class="drop-area" id="dropArea">Drag, Drop, Paste or Click to Upload Image</div>
+        <input type="file" id="fileInput" style="display:none;">
+        <img id="preview" src="" alt="" hidden>
+        <div class="progress" id="progress"></div>
+        <textarea id="result" placeholder="Extracted text will appear here..."></textarea>
+        <div class="buttons">
+            <button id="copyBtn">Copy Text</button>
+            <button id="clearBtn">Clear</button>
+        </div>
+    </div>
+</body>
+</html>
